@@ -1,0 +1,3 @@
+D:/proiect_SSC/Testare_2_UART/project_1/platformTestUART/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+D:/proiect_SSC/Testare_2_UART/project_1/platformTestUART/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+D:/proiect_SSC/Testare_2_UART/project_1/platformTestUART/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

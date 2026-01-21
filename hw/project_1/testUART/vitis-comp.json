@@ -1,0 +1,15 @@
+{
+  "name": "testUART",
+  "type": "HOST",
+  "platform": "D:\\proiect_SSC\\Testare_2_UART\\project_1\\platformTestUART\\export\\platformTestUART\\platformTestUART.xpfm",
+  "domain": "standalone_ps7_cortexa9_0",
+  "cpuInstance": "ps7_cortexa9_0",
+  "cpuType": "cortex-a9",
+  "os": "standalone",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": []
+  },
+  "domainRealName": "standalone_ps7_cortexa9_0",
+  "applicationFlow": "EMBEDDED"
+}

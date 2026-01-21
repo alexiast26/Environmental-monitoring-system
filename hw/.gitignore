@@ -1,0 +1,37 @@
+# --- Vivado Temporary and Log Files ---
+*.log
+*.jou
+*.str
+*.backup
+.Xil/
+vivado*.str
+vivado*.ini
+
+# --- Project Directories ---
+*/.Xil/
+*.srcs/utils_1/
+*.runs/
+*.results/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# --- SDK / Vitis Files ---
+.metadata/
+.sdk/
+*.sdk/
+RemoteSystemsTempFiles/
+ide.log
+vitis_pid*.str
+vitis_pid*.log
+
+# --- Bitstream and Hardware Export ---
+# dar de regulă se ignoră pentru a economisi spațiu.
+*.bit
+*.bin
+*.xsa
+
+# --- Project Manager / System Files ---
+*.zip
+*.tar.gz

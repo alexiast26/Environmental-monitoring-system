@@ -1,0 +1,38 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.5",
+   "Default View_TopLeft":"-85,-265",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 5 -x 1460 -y -40 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 5 -x 1460 -y -10 -defaultsOSRD
+preplace port port-id_tx -pg 1 -lvl 5 -x 1460 -y 20 -defaultsOSRD
+preplace port port-id_rx -pg 1 -lvl 0 -x 0 -y 190 -defaultsOSRD
+preplace port port-id_MISO -pg 1 -lvl 0 -x 0 -y -150 -defaultsOSRD
+preplace port port-id_SCLK -pg 1 -lvl 5 -x 1460 -y -120 -defaultsOSRD
+preplace portBus SS -pg 1 -lvl 5 -x 1460 -y 130 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 500 -y 40 -defaultsOSRD
+preplace inst axi_quad_spi -pg 1 -lvl 1 -x 150 -y -50 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 4 -x 1260 -y 0 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 3 -x 930 -y 40 -defaultsOSRD
+preplace netloc UART0_RX_0_1 1 0 3 NJ 190 N 190 690
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 4 30 50 290 -120 720 -70 1110
+preplace netloc processing_system7_0_UART0_TX 1 2 3 730 -140 N -140 1420
+preplace netloc io1_i_0_1 1 0 2 20J -160 270
+preplace netloc axi_quad_spi_sck_o 1 1 4 280J -160 NJ -160 N -160 1440
+preplace netloc axi_quad_spi_ss_o 1 1 4 300J -110 750J -90 1120 130 N
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 2 1 760 20n
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 0 4 20 60 310J -100 710J -80 1100
+preplace netloc processing_system7_0_DDR 1 2 3 700J -150 N -150 1430
+preplace netloc processing_system7_0_FIXED_IO 1 2 3 740J -100 1120 -120 1410
+preplace netloc processing_system7_0_M_AXI_GP0 1 2 2 750J -60 NJ
+preplace netloc ps7_0_axi_periph_M00_AXI 1 0 5 30 -150 NJ -150 690J -130 NJ -130 1400
+levelinfo -pg 1 0 150 500 930 1260 1460
+pagesize -pg 1 -db -bbox -sgen -270 -170 1570 400
+"
+}
+{
+   "da_axi4_cnt":"1",
+   "da_ps7_cnt":"1"
+}
